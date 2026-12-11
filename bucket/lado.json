@@ -1,20 +1,20 @@
 {
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Side-by-side diff of two files with changed words highlighted",
   "homepage": "https://github.com/axxyhtrx/lado",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/axxyhtrx/lado/releases/download/v0.2.1/lado-windows-x86_64.zip",
-      "hash": "0406c28f2b5ca0c7994b0a2e727a642e7f13d09dd7b92bf8073fd28741cde18b"
+      "url": "https://github.com/axxyhtrx/lado/releases/download/v0.2.2/lado-windows-x86_64.zip",
+      "hash": "464414a400d697be7028155527776e00138ed03e58e74f96a8fd12901ffa62fb"
     },
     "32bit": {
-      "url": "https://github.com/axxyhtrx/lado/releases/download/v0.2.1/lado-windows-x86.zip",
-      "hash": "09f203f7ddcfad5e13953bf5f724f1607395cb86fc4310a5cd3bc9e5b21a1af9"
+      "url": "https://github.com/axxyhtrx/lado/releases/download/v0.2.2/lado-windows-x86.zip",
+      "hash": "436c6b5128a7147590313c24821eaf1b93be013fc6a61eb15da2377da3968b0f"
     },
     "arm64": {
-      "url": "https://github.com/axxyhtrx/lado/releases/download/v0.2.1/lado-windows-arm64.zip",
-      "hash": "f14520adcda16c954dd5378fc14849533c53015ed5bbf5f27693e4df845431cd"
+      "url": "https://github.com/axxyhtrx/lado/releases/download/v0.2.2/lado-windows-arm64.zip",
+      "hash": "5032de05889676cc852345976b51001c1c64a97d539e76e120473616bedd81a4"
     }
   },
   "bin": "lado.exe",
